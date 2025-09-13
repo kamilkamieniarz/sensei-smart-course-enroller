@@ -1,0 +1,14 @@
+# System / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+*.code-workspace
+
+# Composer / Node (na przyszłość)
+vendor/
+node_modules/
+
+# Backupy / cache
+*.log
+*.bak
+*.tmp
